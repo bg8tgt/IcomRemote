@@ -1,0 +1,27 @@
+# ---- 构建产物（体积大，不入库）----
+dist/
+dist_win7/
+build/
+*.exe
+*.zip
+
+# ---- 运行时数据 ----
+userdata/
+*.log
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- 误创建的文件 ----
+逆向rsIcomRemotedocsscreensall_functions.png
